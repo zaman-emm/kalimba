@@ -86,7 +86,7 @@ function Loader() {
     <Html center>
       <div className="viewer-loader">
         {errors?.length ? 'Hmm, something went wrong' : active ? `Loading ${Math.round(progress)}%` : 'Almost there…'}
-        <span>first load can take a moment ✨</span>
+        <span>first load can take a moment</span>
       </div>
     </Html>
   );
