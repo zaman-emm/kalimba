@@ -9,9 +9,11 @@ const sections = [
 ];
 
 export default function App() {
+  const kalimbaModelUrl = `${import.meta.env.BASE_URL}kalimba.glb`;
+
   return (
     <div className="app">
-      <ModelViewer url="/kalimba.glb" />
+      <ModelViewer url={kalimbaModelUrl} />
 
       <div className="ui-layer">
         <header className="header">
