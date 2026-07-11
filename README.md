@@ -1,5 +1,5 @@
 # Kalimba — K.01 System
-
+!(kalimba/kalimba-ui.png)
 Kalimba began with a simple creative prompt: take a 3D kalimba asset and make it feel less like an object placed on a webpage, and more like an instrument being presented in a gallery, a workshop, or an industrial product manual.
 
 The result is a full-screen interactive showcase where the kalimba is the hero object. The interface does not compete with it through conventional cards, panels, or button-heavy controls. Instead, it surrounds the instrument with annotations, specifications, rules, and quiet invitations to interact.
